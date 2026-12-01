@@ -1,0 +1,4 @@
+{
+  "service": "e-Hailer mock tracking",
+  "example": "/api/v1/tracking/DEMO-1001"
+}
