@@ -7,11 +7,16 @@ the whole request path in one file before introducing a database.
 
 ## Run locally
 
-Use Node.js 24 and start the Netlify development server.
+Use Node.js 24. The local HTTP server calls the same handler that Netlify runs.
 
 ```sh
 npm test
-npx netlify-cli dev --offline
+npm run dev
+```
+
+From a second terminal, try the API.
+
+```sh
 curl -i http://localhost:8888/api/v1/tracking/DEMO-1001
 ```
 
